@@ -1,0 +1,11 @@
+.java {
+    width: full;
+    height: display;
+}
+
+.java h1 {
+    text-align: center;
+    font-size: 48px;
+    color: red;
+    background:aqua;
+}
